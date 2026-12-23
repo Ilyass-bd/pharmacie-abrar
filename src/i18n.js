@@ -1,0 +1,36 @@
+// Interface texts. Product names and pharmacy details are in site.config.json.
+export const strings = {
+  fr: {
+    language: 'Langue', darkMode: 'Mode sombre', openUntil: 'Ouverte jusqu’à {t}', closedToday: 'Fermée. Ouvre à {t}', closedTomorrow: 'Fermée. Ouvre demain à {t}', closedLater: 'Fermée. Ouvre {d} à {t}',
+    call: 'Appeler', directions: 'Itinéraire', whatsapp: 'WhatsApp', search: 'Chercher un produit…', all: 'Tout', baby: 'Bébé', skin: 'Peau et soleil', dental: 'Dents', devices: 'Matériel',
+    products: 'Nos produits', services: 'Nos services', free: 'Gratuit', 
+    how: 'Comment ça marche', steps: [['Vérifiez', 'Touchez « Disponible ? » sur un produit.'], ['Réservez', 'Envoyez le message prêt sur WhatsApp.'], ['Retirez', 'Passez le prendre à la pharmacie.']],
+    reviews: 'Avis des clients', sampleReviews: 'Exemples d’avis, à remplacer par ceux de vrais clients.', stars: '{n} étoiles sur 5',
+    faq: 'Questions fréquentes', questions: [['Puis-je commander un médicament en ligne ?', 'Vos médicaments vous sont remis à la pharmacie, avec les conseils du pharmacien.'], ['Faites-vous la livraison ?', 'Oui pour le matériel médical, dans le quartier. Les autres produits : bientôt.'], ['Faut-il payer pour réserver ?', 'La réservation est gratuite. Vous payez en venant chercher le produit.'], ['Êtes-vous ouverts le dimanche ?', 'Le dimanche, la pharmacie de garde vous accueille. Elle est indiquée sur cette page.']], noResults: 'Aucun produit trouvé. Demandez-nous sur WhatsApp.', ask: 'Disponible ?', askHint: 'Touchez pour vérifier', available: 'Disponible', unavailable: 'Pas disponible', reserve: 'Réserver sur WhatsApp', askWhen: 'Demander quand', questionOut: 'Bonjour {s}, quand « {p} » sera-t-il de nouveau disponible ?', askLabel: 'Demander si disponible : {p}', question: 'Bonjour {s}, pouvez-vous me réserver « {p} » ?', hello: 'Bonjour {s},',
+    noOnline: 'Pour vos médicaments et vos conseils, le pharmacien vous accueille à la pharmacie.',
+    duty: 'Pharmacie de garde', noDuty: 'La garde de ce soir n’est pas encore affichée. Appelez-nous pour la connaître.', dutyCall: 'Appeler la garde',
+    hours: 'Horaires', closed: 'Fermée', contact: 'Nous trouver', phone: 'Téléphone', dh: 'DH',
+  },
+  en: {
+    language: 'Language', darkMode: 'Dark mode', openUntil: 'Open until {t}', closedToday: 'Closed. Opens at {t}', closedTomorrow: 'Closed. Opens tomorrow at {t}', closedLater: 'Closed. Opens {d} at {t}',
+    call: 'Call', directions: 'Directions', whatsapp: 'WhatsApp', search: 'Search a product…', all: 'All', baby: 'Baby', skin: 'Skin and sun', dental: 'Teeth', devices: 'Devices',
+    products: 'Our products', services: 'Our services', free: 'Free', 
+    how: 'How it works', steps: [['Check', 'Tap “In stock?” on a product.'], ['Reserve', 'Send the ready message on WhatsApp.'], ['Collect', 'Pick it up at the pharmacy.']],
+    reviews: 'Customer reviews', sampleReviews: 'Example reviews, to be replaced with real customers’ reviews.', stars: '{n} stars out of 5',
+    faq: 'Common questions', questions: [['Can I order medicine online?', 'Your medicines are given to you at the pharmacy, with the pharmacist’s advice.'], ['Do you deliver?', 'Yes for medical equipment, in the neighbourhood. Other products: coming soon.'], ['Do I pay to reserve?', 'Reserving is free. You pay when you collect the product.'], ['Are you open on Sunday?', 'On Sunday the duty pharmacy welcomes you. You can find it on this page.']], noResults: 'No product found. Ask us on WhatsApp.', ask: 'In stock?', askHint: 'Tap to check', available: 'In stock', unavailable: 'Out of stock', reserve: 'Reserve on WhatsApp', askWhen: 'Ask when', questionOut: 'Hello {s}, when will “{p}” be back in stock?', askLabel: 'Ask if available: {p}', question: 'Hello {s}, can you reserve “{p}” for me?', hello: 'Hello {s},',
+    noOnline: 'For your medicines and advice, the pharmacist welcomes you at the pharmacy.',
+    duty: 'Night-duty pharmacy', noDuty: 'Tonight’s duty pharmacy is not listed yet. Call us to find out.', dutyCall: 'Call the duty pharmacy',
+    hours: 'Opening hours', closed: 'Closed', contact: 'Find us', phone: 'Phone', dh: 'DH',
+  },
+  ar: {
+    language: 'اللغة', darkMode: 'الوضع الداكن', openUntil: 'مفتوحة إلى غاية {t}', closedToday: 'مغلقة. تفتح على الساعة {t}', closedTomorrow: 'مغلقة. تفتح غدا على الساعة {t}', closedLater: 'مغلقة. تفتح يوم {d} على الساعة {t}',
+    call: 'اتصل', directions: 'الاتجاهات', whatsapp: 'واتساب', search: 'ابحث عن منتج…', all: 'الكل', baby: 'الرضع', skin: 'البشرة والشمس', dental: 'الأسنان', devices: 'الأجهزة',
+    products: 'منتجاتنا', services: 'خدماتنا', free: 'مجانا', 
+    how: 'كيف تعمل الخدمة', steps: [['تحقق', 'اضغط على «متوفر؟» عند المنتج.'], ['احجز', 'أرسل الرسالة الجاهزة عبر واتساب.'], ['استلم', 'خذ المنتج من الصيدلية.']],
+    reviews: 'آراء الزبناء', sampleReviews: 'آراء نموذجية، تعوض بآراء زبناء حقيقيين.', stars: '{n} نجوم من 5',
+    faq: 'أسئلة متكررة', questions: [['هل يمكنني طلب دواء عبر الإنترنت؟', 'تتسلمون أدويتكم داخل الصيدلية مع نصائح الصيدلي.'], ['هل تقومون بالتوصيل؟', 'نعم للأجهزة الطبية داخل الحي. باقي المنتجات: قريبا.'], ['هل أدفع من أجل الحجز؟', 'الحجز مجاني، وتدفع عند استلام المنتج.'], ['هل تفتحون يوم الأحد؟', 'يوم الأحد تستقبلكم صيدلية الحراسة، وتجدونها في هذه الصفحة.']], noResults: 'لم نجد أي منتج. اسألنا عبر واتساب.', ask: 'متوفر؟', askHint: 'اضغط للتحقق', available: 'متوفر', unavailable: 'غير متوفر', reserve: 'احجز عبر واتساب', askWhen: 'اسأل متى', questionOut: 'مرحبا {s}، متى سيتوفر «{p}» من جديد؟', askLabel: 'اسأل عن توفر: {p}', question: 'مرحبا {s}، هل يمكنكم أن تحجزوا لي «{p}»؟', hello: 'مرحبا {s}،',
+    noOnline: 'للدواء والنصيحة، الصيدلي في استقبالكم داخل الصيدلية.',
+    duty: 'صيدلية الحراسة', noDuty: 'صيدلية الحراسة لهذه الليلة غير معلنة بعد. اتصل بنا لمعرفتها.', dutyCall: 'اتصل بصيدلية الحراسة',
+    hours: 'أوقات العمل', closed: 'مغلقة', contact: 'أين تجدوننا', phone: 'الهاتف', dh: 'درهم',
+  },
+}

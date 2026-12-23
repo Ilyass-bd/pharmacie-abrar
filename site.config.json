@@ -1,0 +1,46 @@
+{
+  "name": "Pharmacie Abrar",
+  "logo": "logo.svg",
+  "whatsappNumber": "",
+  "phone": "+212 5 00 00 00 00",
+  "address": { "fr": "12 avenue Exemple, Casablanca", "en": "12 Example Avenue, Casablanca", "ar": "12 شارع المثال، الدار البيضاء" },
+  "mapsQuery": "12 avenue Exemple, Casablanca",
+  "showPrices": true,
+  "hours": {
+    "1": ["09:00", "20:30"], "2": ["09:00", "20:30"], "3": ["09:00", "20:30"],
+    "4": ["09:00", "20:30"], "5": ["09:00", "20:30"], "6": ["09:00", "20:30"], "0": null
+  },
+  "duty": [
+    { "from": "2026-12-01", "to": "2026-12-31", "name": "Pharmacie Exemple", "address": "4 rue Modèle", "phone": "+212 5 00 00 00 01" },
+    { "from": "2027-01-01", "to": "2027-01-31", "name": "Pharmacie Modèle", "address": "8 boulevard Échantillon", "phone": "+212 5 00 00 00 02" },
+    { "from": "2027-02-01", "to": "2027-02-28", "name": "Pharmacie Échantillon", "address": "21 rue Essai", "phone": "+212 5 00 00 00 03" },
+    { "from": "2027-03-01", "to": "2027-04-30", "name": "Pharmacie Exemple", "address": "4 rue Modèle", "phone": "+212 5 00 00 00 01" },
+    { "from": "2027-05-01", "to": "2027-08-31", "name": "Pharmacie Modèle", "address": "8 boulevard Échantillon", "phone": "+212 5 00 00 00 02" },
+    { "from": "2027-09-01", "to": "2027-12-31", "name": "Pharmacie Échantillon", "address": "21 rue Essai", "phone": "+212 5 00 00 00 03" }
+  ],
+  "colors": { "bg": "#f1f6f8", "ink": "#10323f", "muted": "#4d6873", "card": "#ffffff", "brand": "#0b7a75", "brandInk": "#ffffff", "soft": "#dcecee", "accent": "#0b7a75", "panel": "#10323f", "tile": "#dcecee", "yes": "#0c6b45", "no": "#b3261e" },
+  "darkColors": { "bg": "#0d1b21", "ink": "#e8f3f5", "muted": "#9db7bf", "card": "#152a33", "brand": "#0b7a75", "brandInk": "#ffffff", "soft": "#1e3a44", "accent": "#6fd6cc", "panel": "#1f4250", "tile": "#c4dadd", "yes": "#5fd39b", "no": "#ff9a90" },
+  "services": [
+    {"price":0,"name":{"fr":"Prise de tension","en":"Blood pressure check","ar":"قياس ضغط الدم"},"info":{"fr":"Sans rendez-vous","en":"No appointment needed","ar":"بدون موعد"}},
+    {"price":20,"name":{"fr":"Test de glycémie","en":"Blood sugar test","ar":"تحليل السكر في الدم"},"info":{"fr":"Résultat en une minute","en":"Result in one minute","ar":"النتيجة في دقيقة"}},
+    {"price":0,"name":{"fr":"Pesée bébé","en":"Baby weighing","ar":"وزن الرضيع"},"info":{"fr":"Aux heures d’ouverture","en":"During opening hours","ar":"خلال أوقات العمل"}},
+    {"price":30,"name":{"fr":"Livraison de matériel","en":"Equipment delivery","ar":"توصيل الأجهزة الطبية"},"info":{"fr":"Matériel médical, dans le quartier","en":"Medical equipment, in the neighbourhood","ar":"الأجهزة الطبية، داخل الحي"}}
+  ],
+  "reviews": [
+    {"name":"Salma","stars":5,"text":{"fr":"J’ai vérifié avant de venir, le produit m’attendait. Très pratique.","en":"I checked before coming and the product was waiting for me. Very handy.","ar":"تأكدت قبل المجيء ووجدت المنتج جاهزا. شيء عملي جدا."}},
+    {"name":"Youssef","stars":5,"text":{"fr":"Équipe accueillante et de bons conseils pour mon bébé.","en":"Friendly team and good advice for my baby.","ar":"فريق لطيف ونصائح جيدة لطفلي."}},
+    {"name":"Imane","stars":4,"text":{"fr":"La pharmacie de garde affichée m’a évité de chercher tard le soir.","en":"Seeing the duty pharmacy saved me a search late at night.","ar":"إظهار صيدلية الحراسة وفر علي البحث في وقت متأخر."}}
+  ],
+  "categories": ["baby", "skin", "dental", "devices"],
+  "products": [
+    { "id": "sunscreen", "available": true, "category": "skin", "shape": "tube", "color": "#f4b860", "price": 149, "name": { "fr": "Crème solaire SPF 50", "en": "Sunscreen SPF 50", "ar": "واقي الشمس SPF 50" }, "info": { "fr": "Visage, 50 ml", "en": "Face, 50 ml", "ar": "للوجه، 50 مل" } },
+    { "id": "wash", "available": true, "category": "skin", "shape": "pump", "color": "#ffffff", "price": 89, "name": { "fr": "Gel lavant doux", "en": "Gentle wash gel", "ar": "جل غسول لطيف" }, "info": { "fr": "Sans savon, 400 ml", "en": "Soap-free, 400 ml", "ar": "بدون صابون، 400 مل" } },
+    { "id": "hands", "available": false, "category": "skin", "shape": "tube", "color": "#f7cfd4", "price": 45, "name": { "fr": "Crème mains", "en": "Hand cream", "ar": "كريم اليدين" }, "info": { "fr": "Peau sèche, 75 ml", "en": "Dry skin, 75 ml", "ar": "للبشرة الجافة، 75 مل" } },
+    { "id": "babywash", "available": true, "category": "baby", "shape": "pump", "color": "#ffd9a0", "price": 75, "name": { "fr": "Gel bain bébé", "en": "Baby bath gel", "ar": "جل استحمام للرضع" }, "info": { "fr": "Corps et cheveux, 500 ml", "en": "Body and hair, 500 ml", "ar": "للجسم والشعر، 500 مل" } },
+    { "id": "change", "available": true, "category": "baby", "shape": "jar", "color": "#cfe8dc", "price": 62, "name": { "fr": "Crème de change", "en": "Nappy cream", "ar": "كريم الحفاظ" }, "info": { "fr": "Protège la peau, 100 g", "en": "Protects the skin, 100 g", "ar": "يحمي البشرة، 100 غ" } },
+    { "id": "paste", "available": true, "category": "dental", "shape": "paste", "color": "#7bc4c4", "price": 39, "name": { "fr": "Dentifrice gencives", "en": "Gum care toothpaste", "ar": "معجون أسنان للثة" }, "info": { "fr": "75 ml", "en": "75 ml", "ar": "75 مل" } },
+    { "id": "brush", "available": true, "category": "dental", "shape": "brush", "color": "#7bc4c4", "price": 29, "name": { "fr": "Brosse à dents souple", "en": "Soft toothbrush", "ar": "فرشاة أسنان ناعمة" }, "info": { "fr": "Adulte", "en": "Adult", "ar": "للكبار" } },
+    { "id": "thermo", "available": true, "category": "devices", "shape": "thermo", "color": "#7bc4c4", "price": 59, "name": { "fr": "Thermomètre", "en": "Thermometer", "ar": "ميزان الحرارة" }, "info": { "fr": "Digital", "en": "Digital", "ar": "رقمي" } },
+    { "id": "tension", "available": false, "category": "devices", "shape": "monitor", "color": "#7bc4c4", "price": 349, "name": { "fr": "Tensiomètre", "en": "Blood pressure monitor", "ar": "جهاز قياس الضغط" }, "info": { "fr": "Au bras, automatique", "en": "Upper arm, automatic", "ar": "للذراع، أوتوماتيكي" } }
+  ]
+}
