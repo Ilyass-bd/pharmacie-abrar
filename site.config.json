@@ -1,8 +1,8 @@
 {
   "name": "Pharmacie Abrar",
   "logo": "logo.svg",
-  "whatsappNumber": "",
-  "phone": "+212 5 00 00 00 00",
+  "whatsappNumber": "+212701146769",
+  "phone": "+212 701 146 769",
   "address": { "fr": "12 avenue Exemple, Casablanca", "en": "12 Example Avenue, Casablanca", "ar": "12 شارع المثال، الدار البيضاء" },
   "mapsQuery": "12 avenue Exemple, Casablanca",
   "showPrices": true,
