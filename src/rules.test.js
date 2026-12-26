@@ -8,7 +8,9 @@ import { strings } from './i18n.js'
 const at = (day, time) => ({ day, weekday: new Date(`${day}T12:00:00Z`).getUTCDay(), minutes: Number(time.slice(0, 2)) * 60 + Number(time.slice(3)) })
 
 test('the clock is Morocco time', () => {
-  assert.deepEqual(moroccoNow(new Date('2026-12-23T23:30:00Z')), { day: '2026-12-24', weekday: 4, minutes: 30 })
+  assert.deepEqual(moroccoNow(new Date('2026-12-23T23:30:00Z')), { day: '2026-12-23', weekday: 3, minutes: 23 * 60 + 30 })
+  // Morocco has been on GMT since 20 September 2026; summer 2026 was still GMT+1.
+  assert.deepEqual(moroccoNow(new Date('2026-07-23T23:30:00Z')), { day: '2026-07-24', weekday: 5, minutes: 30 })
 })
 
 test('open during hours, closed at closing time', () => {
