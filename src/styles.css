@@ -32,7 +32,8 @@ button { cursor: pointer; border: 0; background: none; }
 .notice { font-size: .85rem; color: var(--muted); margin-bottom: .8rem; }
 .products { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.75rem, 1fr)); gap: .65rem; margin-bottom: 2rem; }
 .products li { display: flex; flex-direction: column; gap: .2rem; min-width: 0; padding: .65rem; border-radius: 1.1rem; background: var(--card); animation: rise .35s ease-out; }
-.photo { display: grid; place-items: center; height: 7.5rem; border-radius: .7rem; background: var(--tile); margin-bottom: .35rem; }
+.photo { display: grid; place-items: center; height: 7.5rem; border-radius: .7rem; background: var(--tile); margin-bottom: .35rem; overflow: hidden; }
+.photo .art { width: 100%; height: 100%; object-fit: cover; }
 .products h3 { font-size: .95rem; }
 .products p { color: var(--muted); font-size: .8rem; }
 .products strong { font-size: 1.15rem; font-weight: 800; }

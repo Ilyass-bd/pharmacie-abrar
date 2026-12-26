@@ -39,7 +39,7 @@ Edit `site.config.json`.
 - `reviews`: **the ones included are invented examples and the site says so.** For a real pharmacy, use real reviews with the customer’s permission, then remove the `sampleReviews` line. The steps and common questions are in `src/i18n.js`.
 - `products` and `categories`. Set `showPrices` to `false` to hide prices.
 
-`whatsappNumber` uses the international format, for example `+212 6...`. Empty (the demo) lets you pick who receives the message. Interface texts are in `src/i18n.js`, the page description in `index.html`. Products are drawings made for this demo; replace them with real photos.
+`whatsappNumber` uses the international format, for example `+212 6...`. Empty (the demo) lets you pick who receives the message. Interface texts are in `src/i18n.js`, the page description in `index.html`. Product pictures are sample photos from Unsplash in `public/photos`; replace them with the client's own.
 
 Before using it for a real pharmacy, ask the owner to check what local pharmacy rules allow them to publish.
 
@@ -69,4 +69,4 @@ Cloudflare Pages: connect the repository, build command `npm run build`, output 
 
 ## Credits
 
-Fonts: Figtree and Almarai (SIL Open Font License). Drawings and logo made for this project.
+Fonts: Figtree and Almarai (SIL Open Font License). Logo made for this project. Photos from Unsplash (Unsplash License).

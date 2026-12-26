@@ -103,7 +103,7 @@ export default function App() {
           <ul className="products">
             {shown.map((p) => (
               <li key={p.id}>
-                <div className="photo"><Art shape={p.shape} color={p.color} /></div>
+                <div className="photo"><Art id={p.id} size={120} /></div>
                 <h3>{p.name[lang]}</h3>
                 <p>{p.info[lang]}</p>
                 {config.showPrices && <strong>{p.price} {t.dh}</strong>}
