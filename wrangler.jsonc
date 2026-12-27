@@ -1,6 +1,6 @@
 {
   // Free static hosting on Cloudflare Workers.
-  "name": "pharmacie-abrar",
+  "name": "ab-pharmacie",
   "compatibility_date": "2026-10-01",
   "assets": { "directory": "./dist" }
 }

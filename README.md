@@ -1,4 +1,4 @@
-# Pharmacie Abrar
+# AB Pharmacie
 
 Demo showcase site for a pharmacy. It is not a real business: the name, products, prices, phone numbers and night-duty list are samples. **No medicine is sold or ordered online.**
 
