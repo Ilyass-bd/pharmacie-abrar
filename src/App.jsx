@@ -5,6 +5,7 @@ import { dutyFor, mapsUrl, moroccoNow, openState, telUrl, whatsappUrl } from './
 import Art from './Art.jsx'
 import { applyTheme, startsDark } from './theme.js'
 import Stock from './Stock.jsx'
+import MadeBy from './MadeBy.jsx'
 
 const languages = { fr: 'Français', en: 'English', ar: 'العربية' }
 const weekOrder = [1, 2, 3, 4, 5, 6, 0]
@@ -190,7 +191,7 @@ export default function App() {
         <h2>{t.contact}</h2>
         <p>{config.address[lang]}</p>
         <p>{t.phone}: <Phone number={config.phone} /></p>
-      </footer>
+      <MadeBy lang={lang} /></footer>
     </>
   )
 }
